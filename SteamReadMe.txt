@@ -19,4 +19,4 @@ Source code is available on GitHub https://github.com/NBKRedSpy/QM_PauseOnProduc
 
 [h1]Change Log[/h1]
 
-See [url=https://github.com/NBKRedSpy/QM_PauseOnProduction/blob/main/README.md]CHANGELOG.md[/url]
+See [url=https://github.com/NBKRedSpy/QM_PauseOnProduction/blob/main/CHANGELOG.md]CHANGELOG.md[/url]

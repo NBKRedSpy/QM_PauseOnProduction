@@ -15,4 +15,4 @@ Thanks!
 Source code is available on GitHub https://github.com/NBKRedSpy/QM_PauseOnProduction
 
 # Change Log
-See [CHANGELOG.md](https://github.com/NBKRedSpy/QM_PauseOnProduction/blob/main/README.md)
+See [CHANGELOG.md](https://github.com/NBKRedSpy/QM_PauseOnProduction/blob/main/CHANGELOG.md)
